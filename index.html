@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Игры и проекты — nikfa35</title>
+  <title>Игры и приложения — nikfa35</title>
   <style>
     * { box-sizing: border-box; }
     body {
@@ -15,26 +15,34 @@
       line-height: 1.55;
       padding: 40px 20px;
     }
-    .wrap { max-width: 860px; margin: 0 auto; }
-    header { text-align: center; margin-bottom: 40px; }
+    .wrap { max-width: 920px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 36px; }
     h1 {
       color: #00eaff;
-      font-size: 36px;
+      font-size: 34px;
       margin: 0 0 10px;
-      letter-spacing: 2px;
-      text-shadow: 0 0 16px rgba(0, 234, 255, 0.35);
+      letter-spacing: 1.5px;
+      text-shadow: 0 0 16px rgba(0, 234, 255, 0.3);
     }
     .sub { color: #8baac7; font-size: 16px; margin: 0; }
+    .section { margin-top: 34px; }
+    .section-title {
+      color: #ffffff;
+      font-size: 22px;
+      margin: 0 0 16px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #173552;
+    }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 24px;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 20px;
     }
     .card {
       background: #091726;
       border: 2px solid #1c5978;
       border-radius: 14px;
-      padding: 26px;
+      padding: 24px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -50,9 +58,17 @@
       margin-bottom: 12px;
       width: fit-content;
     }
-    .badge-live { background: rgba(0, 255, 136, 0.14); color: #00ff88; border: 1px solid #00ff88; }
-    .badge-soon { background: rgba(255, 208, 0, 0.12); color: #ffd000; border: 1px solid #ffd000; }
-    h2 { color: #ffffff; margin: 0 0 10px; font-size: 22px; }
+    .badge-live {
+      background: rgba(0, 255, 136, 0.14);
+      color: #00ff88;
+      border: 1px solid #00ff88;
+    }
+    .badge-soon {
+      background: rgba(255, 208, 0, 0.12);
+      color: #ffd000;
+      border: 1px solid #ffd000;
+    }
+    h2 { color: #ffffff; margin: 0 0 10px; font-size: 21px; }
     p { color: #b7cde0; margin: 0 0 20px; font-size: 15px; }
     .actions { display: flex; flex-wrap: wrap; gap: 10px; }
     .btn {
@@ -63,8 +79,16 @@
       font-weight: bold;
       font-size: 14px;
     }
-    .btn-primary { background: #085a47; color: #00ff88; border: 1px solid #00ff88; }
-    .btn-secondary { background: #063b55; color: #00eaff; border: 1px solid #00eaff; }
+    .btn-primary {
+      background: #085a47;
+      color: #00ff88;
+      border: 1px solid #00ff88;
+    }
+    .btn-secondary {
+      background: #063b55;
+      color: #00eaff;
+      border: 1px solid #00eaff;
+    }
     footer {
       margin-top: 48px;
       padding-top: 20px;
@@ -79,34 +103,55 @@
 <body>
   <div class="wrap">
     <header>
-      <h1>ИНДИ-ИГРЫ ДЛЯ ANDROID</h1>
+      <h1>ИГРЫ И ПРИЛОЖЕНИЯ</h1>
       <p class="sub">Официальная страница разработчика · RuStore</p>
     </header>
 
-    <div class="grid">
-      <div class="card">
-        <div>
-          <span class="badge badge-live">ДОСТУПНО В RUSTORE</span>
-          <h2>ЭНЕРГОСЕТЬ</h2>
-          <p>Неоновая логическая головоломка: 50 уровней, 5 уникальных механик (рубильники, мосты, две сети, диоды) и работа без интернета.</p>
+    <section class="section" id="games">
+      <h2 class="section-title">Игры</h2>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <span class="badge badge-live">ДОСТУПНО В RUSTORE</span>
+            <h2>ЭНЕРГОСЕТЬ</h2>
+            <p>Неоновая головоломка об электрических схемах: уровни с нарастающей сложностью, усилители сигнала, подсказки, работа без интернета и сохранение прогресса.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://apps.rustore.ru/app/com.energoset.game" target="_blank" rel="noopener">Скачать в RuStore</a>
+            <a class="btn btn-secondary" href="./energoset.html">Подробнее об игре</a>
+          </div>
         </div>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://apps.rustore.ru/app/com.energoset.game" target="_blank" rel="noopener">Скачать в RuStore</a>
-          <a class="btn btn-secondary" href="./energoset.html">Подробнее об игре</a>
-        </div>
-      </div>
 
-      <div class="card">
-        <div>
-          <span class="badge badge-soon">СКОРО РЕЛИЗ</span>
-          <h2>НОВЫЙ ПРОЕКТ</h2>
-          <p>Следующая игра уже в разработке и скоро появится в каталоге RuStore. Следите за обновлениями на этой странице!</p>
-        </div>
-        <div class="actions">
-          <span class="btn btn-secondary" style="opacity: 0.65; cursor: default;">В разработке</span>
+        <div class="card">
+          <div>
+            <span class="badge badge-soon">РЕЛИЗ В RUSTORE</span>
+            <h2>ДЕРЕВЕНСКИЙ ХОРРОР</h2>
+            <p>Мрачный интерактивный хоррор с выбором решений, атмосферными сценами, звуком, вибрацией и несколькими концовками.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://apps.rustore.ru/app/com.studio.villagehorror" target="_blank" rel="noopener">Открыть в RuStore</a>
+            <a class="btn btn-secondary" href="./villagehorror.html">Подробнее об игре</a>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
+
+    <section class="section" id="apps">
+      <h2 class="section-title">Приложения</h2>
+      <div class="grid">
+        <div class="card">
+          <div>
+            <span class="badge badge-live">РЕЛИЗ В RUSTORE</span>
+            <h2>ДО ЗАРПЛАТЫ</h2>
+            <p>Калькулятор безопасного дневного лимита до зарплаты, учёт обязательных платежей и сплитов, прогноз кассовых разрывов, примерка покупок и экспорт отчётов в Excel.</p>
+          </div>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://apps.rustore.ru/app/com.studio.dozarplaty" target="_blank" rel="noopener">Открыть в RuStore</a>
+            <a class="btn btn-secondary" href="./dozarplaty.html">Подробнее о приложении</a>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <footer>
       <a href="./privacy.html">Политика конфиденциальности</a> · <a href="./app-ads.txt">app-ads.txt</a>
